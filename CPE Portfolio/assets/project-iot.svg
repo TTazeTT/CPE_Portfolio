@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='480' viewBox='0 0 800 480'>
+  <rect width='100%' height='100%' fill='#071028'/>
+  <g fill='none' stroke='#7dd3fc' stroke-width='6'>
+    <rect x='60' y='60' width='220' height='140' rx='10' opacity='0.16' fill='#062638'/>
+    <rect x='320' y='60' width='420' height='300' rx='12' opacity='0.06' fill='#062638'/>
+    <circle cx='170' cy='130' r='30' fill='#7dd3fc' opacity='0.15'/>
+  </g>
+  <text x='80' y='240' fill='#dbeafe' font-family='Inter,Arial' font-size='26'>IoT Sensor Node</text>
+  <text x='80' y='280' fill='#9fb8d8' font-family='Inter,Arial' font-size='16'>Low-power node • BLE • OTA</text>
+</svg>

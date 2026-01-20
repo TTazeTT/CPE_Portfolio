@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hanz Miguel Deanon — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg"></div>
+
+  <header class="nav glass">
+    <div class="brand">
+      <h1>Hanz Miguel Deanon</h1>
+      <p class="muted">Computer Engineer — Seeking Opportunities</p>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero glass">
+      <div class="hero-left">
+        <h2 id="role-line">Hi, I'm <span class="name">Hanz</span></h2>
+        <h3 class="accent">Computer Engineer</h3>
+        <p class="lead">A dedicated Computer Engineering student with a strong interest in electronics, programming, andhands-on projects. Knowledgeable in Arduino, circuit design, and basic coding. A fast learner, teamplayer, and passionate about using technology to solve real-world problems.</p>
+
+        <div class="actions">
+          <a class="btn primary" href="#contact">Hire Me</a>
+          <a class="btn" href="#projects">View Work</a>
+          <a class="btn" href="#" id="downloadResume">Download Resume</a>
+        </div>
+        <div class="social" aria-label="Social links">
+          <a class="social-btn" href="#" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener">
+            <!-- Instagram SVG -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.2"/><path d="M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener">
+            <!-- Facebook SVG -->
+            <svg width="18" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 2h-3a4 4 0 00-4 4v3H8v4h3v8h4v-8h3l1-4h-4V6a1 1 0 011-1h2V2z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
+            <!-- LinkedIn SVG -->
+            <svg width="18" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-14h4v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="8" width="4" height="14" rx="1" stroke="currentColor" stroke-width="1.2"/><circle cx="4" cy="4" r="1.5" fill="currentColor"/></svg>
+          </a>
+          <a class="social-btn" href="#" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
+            <!-- GitHub SVG -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0018 4.77 5.07 5.07 0 0017.91 1S16.73.65 14 2.48a13.38 13.38 0 00-7 0C4.27.65 3.09 1 3.09 1A5.07 5.07 0 003 4.77 5.44 5.44 0 001 10.5c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 006.5 20.6V24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar glass">
+          <img src="assets/profile.png" alt="Hanz Miguel Deanon" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="glass section">
+      <h3>Experience</h3>
+      <div class="filters" role="tablist" aria-label="Experience Filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="education">Education</button>
+        <button class="filter-btn" data-filter="work">Work</button>
+        <button class="filter-btn" data-filter="activities">Activities</button>
+      </div>
+      <button id="toggleCerts" class="cert-btn" aria-expanded="false" aria-controls="certList">Certificates</button>
+
+      <ul class="experience-list">
+        <li class="experience" data-type="work">
+          <h4>DJ and Event Music Spinner — DJ Hanz</h4>
+          <ul><li class="exp-info">Performs at weddings and special events; manages event music and equipment.</li></ul>
+        </li>
+
+        <li class="experience" data-type="work">
+          <h4>Event & Wedding Coordinator — Sweet Moments by Ronald Deanon</h4>
+          <ul><li class="exp-info">Organizes ceremonies and manages logistics for smooth event execution.</li></ul>
+        </li>
+
+        <li class="experience" data-type="work">
+          <h4>Freelance PC Technician</h4>
+          <ul><li class="exp-info">Troubleshoots and repairs PCs; builds custom desktop systems.</li></ul>
+        </li>
+
+        <li class="experience" data-type="work">
+          <h4>Social Media Manager / Video Editor — Sweet Moments by Ronald Deanon</h4>
+          <ul><li class="exp-info">Produces and edits wedding highlight reels and social media teasers.</li></ul>
+        </li>
+
+        <li class="experience" data-type="activities">
+          <h4>Freelance Graphic Designer</h4>
+          <ul><li class="exp-info">Creates t-shirt designs and social media graphics using Photoshop and Canva.</li></ul>
+        </li>
+
+        <li class="experience" data-type="activities">
+          <h4>Student Organization Member</h4>
+          <ul><li class="exp-info">Supports event planning, technical setup, and documentation for college org events.</li></ul>
+        </li>
+
+        <li class="experience" data-type="education">
+          <h4>B.S. Computer Engineering — University of San Agustin</h4>
+          <ul><li class="exp-info">3rd Year student; courses include electronics, microcontrollers, and embedded systems.</li></ul>
+        </li>
+
+        <li class="experience" data-type="education">
+          <h4>Senior High School — Capiz National High School (STEM)</h4>
+          <ul><li class="exp-info">Graduated with honors; focused on STEM coursework.</li></ul>
+        </li>
+
+        <li class="experience" data-type="education">
+          <h4>Junior High & Elementary</h4>
+          <ul><li class="exp-info">Graduated with honors from Panay Central School and Capiz National High School.</li></ul>
+        </li>
+      </ul>
+
+      <div id="certList" class="certificates hidden" aria-hidden="true">
+        <h4>Certificates</h4>
+        <ul>
+          <li>Cybersecurity Basics: Safeguarding your Online Presence — University of San Agustin (May 2024)</li>
+          <li>Raspberry Pi Pico for Smart Automation — University of San Agustin (May 2024)</li>
+          <li>Ethical Hacking: Unveiling Vulnerabilities — University of San Agustin (May 2024)</li>
+          <li>Web3 for Dummies: Introduction to the Decentralized Web — University of San Agustin (May 2024)</li>
+          <li>AI Fundamentals with IBM Skills Build — Cisco Networking Academy (Nov 2024)</li>
+          <li>Artificial Intelligence Fundamentals — IBM Skills Build (Nov 2024)</li>
+          <li>Introduction to C — Sololearn (Sept 2024)</li>
+          <li>Introduction to C++ — Sololearn (Sept 2024)</li>
+          <li>AI At Work: Innovation Shaping Everyday Life — ICPEP Region 6</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="glass section">
+      <h3>Technologies</h3>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-name">Embedded C / C++</div>
+          <div class="skill-bar" data-percent="100"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Computer Building & Troubleshooting</div>
+          <div class="skill-bar" data-percent="85"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Printer Troubleshooting</div>
+          <div class="skill-bar" data-percent="65"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Photo & Video Editing</div>
+          <div class="skill-bar" data-percent="85"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Python</div>
+          <div class="skill-bar" data-percent="85"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Web (HTML/CSS/JS) & APIs</div>
+          <div class="skill-bar" data-percent="70"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Git / CI</div>
+          <div class="skill-bar" data-percent="80"><div class="skill-fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="glass section">
+      <h3>Projects</h3>
+      <div class="filters" role="tablist" aria-label="Project Filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="software">Software</button>
+        <button class="filter-btn" data-filter="hardware">Hardware</button>
+        <button class="filter-btn" data-filter="mix">Mix</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project" data-type="software">
+          <div class="project-media placeholder">Python OCR</div>
+          <h4>Python Offline Image-to-Text</h4>
+          <p>Offline OCR tool using local models to extract text from images without cloud dependency.</p>
+          <div class="project-actions"><a class="btn" href="projects/python-ocr.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="software">
+          <div class="project-media placeholder">CSC PDF Indexer</div>
+          <h4>CSC Website — PDF to Searchable Content</h4>
+          <p>Content management site that ingests PDFs and indexes text to make documents searchable.</p>
+          <div class="project-actions"><a class="btn" href="projects/csc-pdf-indexer.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="software">
+          <div class="project-media placeholder">Flipbook Invite</div>
+          <h4>Online Flipbook Wedding Invitation</h4>
+          <p>Interactive flipbook invitation with responsive page transitions and sharing links.</p>
+          <div class="project-actions"><a class="btn" href="projects/flipbook-invite.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="hardware">
+          <div class="project-media placeholder">LED Matrix</div>
+          <h4>4x16x4 LED Lights Matrix</h4>
+          <p>Custom LED matrix driven by microcontroller for animated lighting displays.</p>
+          <div class="project-actions"><a class="btn" href="projects/led-matrix.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="hardware">
+          <div class="project-media placeholder">Smart Drip</div>
+          <h4>Smart Drip System</h4>
+          <p>Automated irrigation controller with moisture sensing and scheduling.</p>
+          <div class="project-actions"><a class="btn" href="projects/smart-drip.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="hardware">
+          <div class="project-media placeholder">PC Build</div>
+          <h4>Computer Builds</h4>
+          <p>Custom desktop builds optimized for performance or budget, including diagnostics and setup.</p>
+          <div class="project-actions"><a class="btn" href="projects/computer-builds.html">View Project</a></div>
+        </article>
+
+        <article class="project" data-type="hardware">
+          <div class="project-media placeholder">CO Sensor</div>
+          <h4>CO Sensor with AI Predictions</h4>
+          <p>Carbon monoxide sensing system that uses simple ML models to predict risk patterns.</p>
+          <div class="project-actions"><a class="btn" href="projects/co-sensor.html">View Project</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="glass section contact">
+      <h3>Contact</h3>
+      <p>If you'd like to reach out, use the contact details below or connect on LinkedIn / GitHub.</p>
+      <div class="contact-details">
+        <p><strong>Address:</strong> Brgy. Bonga, Panay, Capiz</p>
+        <p><strong>Phone:</strong> <a class="muted" href="tel:+639398265320">09398265320</a></p>
+        <p><strong>Email:</strong> <a class="muted" href="mailto:hdeanon@usa.edu.ph">hdeanon@usa.edu.ph</a></p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:hdeanon@usa.edu.ph?subject=Opportunity%20for%20Hanz%20Miguel%20Deanon">Email Me</a>
+        <a class="btn" href="#">LinkedIn</a>
+        <a class="btn" href="#">GitHub</a>
+      </div>
+    </section>
+
+    <footer class="glass footer">
+      <p class="muted">© <span id="year"></span> Hanz Miguel Deanon — Computer Engineer</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
